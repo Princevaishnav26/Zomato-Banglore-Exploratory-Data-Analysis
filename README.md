@@ -549,38 +549,6 @@ flowchart LR
 
 ---
 
-## 🗺️ Future Roadmap
-
-- [ ] **Duplicate Detection** — Identify and remove duplicate restaurant entries based on name + location
-- [ ] **Cuisine Normalization** — Standardize cuisine labels (e.g., `"North Indian"` vs `"north indian"`)
-- [ ] **Unit Tests** — Add pytest-based tests for all cleaning functions with edge cases
-- [ ] **requirements.txt** — Pin exact dependency versions for reproducibility
-- [ ] **Interactive Dashboards** — Replace static PNGs with Plotly/Dash interactive visualizations
-- [ ] **Sentiment Analysis** — Analyze the `reviews_list` column for customer sentiment
-- [ ] **Geographic Mapping** — Plot restaurant density on an actual Bangalore map using Folium
-- [ ] **CLI Arguments** — Accept input/output paths and chart selection via `argparse`
-- [ ] **Logging** — Replace print statements with Python's `logging` module
-- [ ] **Docker Support** — Containerize the pipeline for environment-agnostic execution
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! To get started:
-
-1. Fork the repository
-2. Create a feature branch: `git checkout -b feature/your-feature`
-3. Commit your changes: `git commit -m "Add your feature"`
-4. Push to the branch: `git push origin feature/your-feature`
-5. Open a Pull Request
-
-Please ensure your code follows PEP 8 conventions and includes docstrings for any new functions.
-
----
-
-## 📄 License
-
-This project is provided for **educational and analysis purposes**. The Zomato dataset is publicly available and used here under fair use for data science learning.
 
 ---
 
