@@ -1,0 +1,17 @@
+# Environments
+venv/
+env/
+.env
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS generated files
+.DS_Store
+
+# Data files (ignored due to size limits)
+*.csv
+data/*.csv
+zomato.csv
